@@ -1,0 +1,106 @@
+* {
+   margin: 0;
+   padding: 0;
+}
+
+body {
+   height: 100vh;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   background-color: rgb(76, 139, 118);
+}
+
+.displaytimer {
+   background-color: rgb(101, 228, 228);
+   padding: 10px 40px;
+   font-size: 30px;
+   border-radius: 5px;
+   font-weight: bold;
+   margin-top: 10px;
+}
+
+.btns {
+   margin-top: 30px;
+}
+
+button {
+   height: 30px;
+   width: 60px;
+   margin: 5px;
+   text-align: center;
+   border-radius: 4px;
+   border: none;
+   outline: none;
+   padding: 0 6px 0 8px;
+   font-size: 18px;
+   font-weight: bold;
+   margin-top: 40px;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   cursor: pointer;
+}
+
+.start {
+   background-color: green;
+   color: white;
+}
+
+.stop {
+   background-color: red;
+   color: white;
+}
+
+.reset {
+   background-color: blue;
+   color: white;
+}
+
+.box {
+   height: 20px;
+   width: 20px;
+   margin: 5px;
+   border: 1px solid black;
+   border-radius: 50%;
+   margin-bottom: 30px;
+   margin-top: 20px;
+}
+
+.container {
+   display: flex;
+   margin-bottom: 10px;
+}
+
+.card {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   height: 400px;
+   width: 250px;
+   background-color: rgb(230, 221, 230);
+   border-radius: 5px;
+}
+.info{
+   position: relative;
+   width: 250px;
+   margin-top: 30px;
+}
+h2{
+  display: flex;
+  left: 15px;
+  top: 10px;
+  position: absolute;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: blueviolet;
+}
+h3{
+   top: 50px;
+   position: absolute;
+   left: 40px;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   color: rgb(46, 69, 70);
+}
+p{
+   margin-top: 40px;
+   font-family: sans-serif;
+}
